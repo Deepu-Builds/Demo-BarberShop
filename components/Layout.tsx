@@ -39,7 +39,7 @@ const Navbar: React.FC = () => {
                   DEMO
                 </span>
                 <span className="text-[10px] text-gold-500 tracking-[0.2em] uppercase">
-                  Est. 2023
+                  Est. 2025
                 </span>
               </div>
             </Link>

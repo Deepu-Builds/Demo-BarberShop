@@ -7,7 +7,7 @@ const Hero = () => (
   <section className="relative h-[90vh] flex items-center justify-center overflow-hidden">
     <div className="absolute inset-0 z-0">
       <img 
-        src="https://images.unsplash.com/photo-1503951914875-452162b7f304?q=80&w=2000&auto=format&fit=crop" 
+        src="/BarberShopInterior.jpeg" 
         alt="Barber Shop Interior" 
         className="w-full h-full object-cover opacity-40 grayscale"
       />
